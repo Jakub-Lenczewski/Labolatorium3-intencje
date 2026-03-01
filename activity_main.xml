@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/przyciskPokazOsobe"
+        android:text="Wywołaj aktywność z imieniem i nazwiskiem"
+        android:layout_marginBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/przyciskOtworzStrone"
+        android:text="Wywołaj aplikację obsługującą podany adres URL"
+        android:layout_marginBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/przyciskPokazLokalizacje"
+        android:text="Wyświetl aktywność z danym położeniem"
+        android:layout_marginBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/wprowadzAdresStrony"
+        android:hint="Wpisz adres URL (np. https://www.google.com)"
+        android:text="https://www.google.com"
+        android:inputType="textUri"
+        android:layout_marginTop="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>
